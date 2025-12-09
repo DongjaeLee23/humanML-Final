@@ -1,0 +1,41 @@
+{
+  "timestamp": "2025-12-04 18:09:33",
+  "hyperparameters": {
+    "epochs": 100,
+    "learning_rate": 0.0001,
+    "batch_size": 64,
+    "l2_lambda": 0.01
+  },
+  "final_results": {
+    "baseline": {
+      "final_train_acc": 32.325,
+      "final_val_acc": 34.1875,
+      "best_val_acc": 34.25,
+      "generalization_gap": -1.8624999999999972,
+      "final_context0_acc": 29.5,
+      "final_context1_acc": 30.0,
+      "final_context2_acc": 55.25,
+      "final_context3_acc": 22.0
+    },
+    "context_conditional": {
+      "final_train_acc": 60.7125,
+      "final_val_acc": 83.9375,
+      "best_val_acc": 83.9375,
+      "generalization_gap": -23.225,
+      "final_context0_acc": 80.5,
+      "final_context1_acc": 81.25,
+      "final_context2_acc": 77.25,
+      "final_context3_acc": 96.75
+    },
+    "mixture_of_experts": {
+      "final_train_acc": 69.1125,
+      "final_val_acc": 85.0,
+      "best_val_acc": 85.1875,
+      "generalization_gap": -15.887500000000003,
+      "final_context0_acc": 78.5,
+      "final_context1_acc": 73.75,
+      "final_context2_acc": 93.5,
+      "final_context3_acc": 94.25
+    }
+  }
+}

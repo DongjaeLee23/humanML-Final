@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints
+checkpoints/
+
+# Dataset files
+data/
+
+# Generated results / plots
+results/

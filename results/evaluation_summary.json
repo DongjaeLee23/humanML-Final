@@ -1,0 +1,110 @@
+{
+  "baseline": {
+    "standard_test": {
+      "overall_acc": 36.75,
+      "context_0_acc": 28.000000000000004,
+      "context_1_acc": 35.75,
+      "context_2_acc": 62.0,
+      "context_3_acc": 21.25,
+      "confusion_rate": 94.56521739130434
+    },
+    "switching": {
+      "blocked_cost": -32.03680468423253,
+      "blocked_surprise_acc": 66.66666666666666,
+      "low_cost": 2.1787601608174327,
+      "low_surprise_acc": 32.91139240506329,
+      "high_cost": -37.171464330413016,
+      "high_surprise_acc": 0.0,
+      "rapid_cost": 0.5964048298327924,
+      "rapid_surprise_acc": 100.0,
+      "surprise_cost": 0.5099506606178963,
+      "surprise_surprise_acc": 50.0
+    },
+    "generalization": {
+      "overall_acc": 42.6,
+      "context_0_acc": 56.30252100840336,
+      "context_1_acc": 45.96774193548387,
+      "context_2_acc": 56.00000000000001,
+      "context_3_acc": 14.393939393939394
+    },
+    "adversarial": {
+      "overall_acc": 30.8,
+      "context_0_acc": 24.8,
+      "context_1_acc": 28.000000000000004,
+      "context_2_acc": 58.4,
+      "context_3_acc": 12.0
+    }
+  },
+  "context_conditional": {
+    "standard_test": {
+      "overall_acc": 82.8125,
+      "context_0_acc": 75.75,
+      "context_1_acc": 74.75,
+      "context_2_acc": 83.75,
+      "context_3_acc": 97.0,
+      "confusion_rate": 63.63636363636363
+    },
+    "switching": {
+      "blocked_cost": -16.938519447929735,
+      "blocked_surprise_acc": 100.0,
+      "low_cost": 2.0663986376165155,
+      "low_surprise_acc": 81.0126582278481,
+      "high_cost": 17.14643304130162,
+      "high_surprise_acc": 100.0,
+      "rapid_cost": -3.4982107855104942,
+      "rapid_surprise_acc": 100.0,
+      "surprise_cost": -4.091195072684528,
+      "surprise_surprise_acc": 50.0
+    },
+    "generalization": {
+      "overall_acc": 79.60000000000001,
+      "context_0_acc": 72.26890756302521,
+      "context_1_acc": 72.58064516129032,
+      "context_2_acc": 74.4,
+      "context_3_acc": 97.72727272727273
+    },
+    "adversarial": {
+      "overall_acc": 81.2,
+      "context_0_acc": 71.2,
+      "context_1_acc": 76.0,
+      "context_2_acc": 81.6,
+      "context_3_acc": 96.0
+    }
+  },
+  "mixture_of_experts": {
+    "standard_test": {
+      "overall_acc": 84.375,
+      "context_0_acc": 73.75,
+      "context_1_acc": 73.25,
+      "context_2_acc": 96.0,
+      "context_3_acc": 94.5,
+      "confusion_rate": 26.8
+    },
+    "switching": {
+      "blocked_cost": -16.060225846925974,
+      "blocked_surprise_acc": 100.0,
+      "low_cost": 0.26334732000209726,
+      "low_surprise_acc": 81.0126582278481,
+      "high_cost": 15.89486858573217,
+      "high_surprise_acc": 100.0,
+      "rapid_cost": -0.8879805244177135,
+      "rapid_surprise_acc": 100.0,
+      "surprise_cost": -4.707109506937314,
+      "surprise_surprise_acc": 50.0
+    },
+    "generalization": {
+      "overall_acc": 74.2,
+      "context_0_acc": 71.42857142857143,
+      "context_1_acc": 70.16129032258065,
+      "context_2_acc": 78.4,
+      "context_3_acc": 76.51515151515152
+    },
+    "adversarial": {
+      "overall_acc": 88.8,
+      "context_0_acc": 82.39999999999999,
+      "context_1_acc": 85.6,
+      "context_2_acc": 100.0,
+      "context_3_acc": 87.2
+    }
+  }
+}
